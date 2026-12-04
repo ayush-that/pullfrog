@@ -617,10 +617,10 @@ export const bundledProviders = {
     },
   }),
   // the same models billed against a MiniMax M Plan subscription. MiniMax serves both on one
-  // endpoint and bills by which key is sent, so the two providers share `MINIMAX_API_KEY` the way
-  // Zen and Go share `OPENCODE_API_KEY`. `minimax` comes first so key-only auto-select never
-  // reports a pay-as-you-go run at the plan's zero cost. no `openRouterResolve`, as with
-  // `kimi-for-coding`: OpenRouter cannot spend a subscription.
+  // endpoint and bills by which key is sent, so the two share `MINIMAX_API_KEY` and the pick
+  // decides only the reported cost and dashboard links, not which balance pays. `minimax` comes
+  // first so key-only auto-select never reports a pay-as-you-go run at the plan's zero cost. no
+  // `openRouterResolve`, as with `kimi-for-coding`: OpenRouter cannot spend a subscription.
   "minimax-coding-plan": provider({
     displayName: "MiniMax M Plan",
     envVars: ["MINIMAX_API_KEY"],
